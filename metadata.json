@@ -1,0 +1,6 @@
+{
+  "name": "Jadwal Waktu Sholat & Adzan",
+  "description": "Aplikasi jadwal waktu sholat presisi berdasarkan lokasi otomatis pengguna lengkap dengan notifikasi adzan dan kompas kiblat.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
